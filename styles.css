@@ -1,0 +1,41 @@
+html {
+  background-color: rgb(6,71,137);
+}
+
+body {
+  width: 500px;
+  height: 600px;
+  margin: 0 auto;
+  background-image: url(./images/kitchen.jpeg);
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  padding: 20px;
+  list-style-type: none;
+}
+
+li {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: rgb(235,242,250);
+  border-bottom: 1px dotted rgb(6,71,137);
+}
+
+.main,
+.title {
+  background-color: rgb(235,242,250);
+  color:rgb(6,71,137);
+}
+
+.main {
+  padding: 12px;
+  text-align: center;
+}
+
+.content {
+  margin-top: 0;
+}

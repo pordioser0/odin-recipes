@@ -1,0 +1,49 @@
+html {
+  background-color: rgb(6, 71, 137);
+}
+
+body {
+  width: 500px;
+  margin: 0 auto;
+  background-color: rgb(235, 242, 250);
+}
+
+li {
+  padding: 10px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+ul,
+#background {
+  padding: 20px;
+}
+
+.main {
+  margin: 0;
+  padding: 12px;
+  text-align: center;
+  color: rgb(6, 71, 137);
+}
+
+.title,
+.description {
+  margin-top: 16px;
+  margin-bottom: 0;
+  color: rgb(6, 71, 137);
+}
+
+.list {
+  margin: 0 20px;
+  padding: 5px;
+}
+
+#button {
+  display: block;
+  font-weight: bold;
+  text-align: center;
+  color: rgb(6, 71, 137);
+}
